@@ -9,7 +9,7 @@
     "./*": "./src/*"
   },
   "dependencies": {
-    "@alcalzone/ansi-tokenize": "0.3.1",
+    "@alcalzone/ansi-tokenize": "0.4.0",
     "@sid-code/shared": "workspace:*",
     "ansi-escapes": "7.3.0",
     "ansi-styles": "7.0.0",
@@ -18,10 +18,10 @@
     "chalk": "6.0.1",
     "cli-boxes": "4.0.1",
     "cli-cursor": "5.0.0",
-    "cli-truncate": "6.1.1",
+    "cli-truncate": "6.2.0",
     "code-excerpt": "4.0.0",
-    "es-toolkit": "1.53.0",
-    "indent-string": "5.0.0",
+    "es-toolkit": "1.53.2",
+    "indent-string": "6.0.0",
     "is-in-ci": "2.0.0",
     "patch-console": "2.0.0",
     "react": "19.3.1",
@@ -29,15 +29,15 @@
     "react-reconciler": "0.33.0",
     "scheduler": "0.27.0",
     "signal-exit": "4.1.0",
-    "slice-ansi": "9.0.1",
+    "slice-ansi": "10.0.1",
     "stack-utils": "2.0.6",
-    "string-width": "8.3.0",
+    "string-width": "9.0.0",
     "strip-ansi": "7.2.0",
-    "supports-hyperlinks": "4.6.0",
-    "type-fest": "5.10.0",
+    "supports-hyperlinks": "5.0.0",
+    "type-fest": "6.0.3",
     "widest-line": "6.0.0",
     "wrap-ansi": "10.0.2",
-    "ws": "8.22.0",
+    "ws": "8.23.1",
     "yoga-layout": "3.2.1"
   }
 }
